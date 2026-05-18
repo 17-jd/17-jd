@@ -30,7 +30,7 @@ I'm a passionate **Full Stack Developer** and **Founder** with a love for buildi
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0073b7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.jaydipdungarani.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0073b7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://jaydipdungarani.com/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaydipdungarani/)
 
@@ -54,7 +54,7 @@ I'm a passionate **Full Stack Developer** and **Founder** with a love for buildi
 
 ## 🚀 Latest Projects
 
-Check out my [Portfolio](https://www.jaydipdungarani.com/) for featured projects and case studies!
+Check out my [Portfolio](https://jaydipdungarani.com/) for featured projects and case studies!
 
 ---
 
